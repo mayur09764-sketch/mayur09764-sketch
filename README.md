@@ -1,16 +1,116 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mayur09764-sketch/mayur09764-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://raw.githubusercontent.com/mayur09764-sketch/mayur09764-sketch/main/banner.png" width="100%" alt="Mayur Kale banner"/>
 
-Here are some ideas to get you started:
+<a href="https://github.com/mayur09764-sketch">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=720&height=50&lines=Hi+there!+I'm+Mayur+Kale+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%92%BB;Building+AI-powered+products+%F0%9F%A4%96;MCA+Student+%26+Lifelong+Learner+%F0%9F%8E%93" alt="Typing animation"/>
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<a href="https://www.linkedin.com/in/mayur-kale-114262295/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/_mayur11__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://mayur09764-sketch.github.io"><img src="https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=mayur09764-sketch&label=Profile%20Views&color=6e40c9&style=flat-square" alt="views"/>
+<img src="https://img.shields.io/github/followers/mayur09764-sketch?label=Followers&style=flat-square&color=1f2a44&labelColor=0d1117" alt="followers"/>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+```yaml
+name:        Mayur Kale
+role:        Full-Stack & GenAI Developer
+education:   DCA → BCA → MCA (pursuing)
+coding_since: 2024
+building:    🔭 Kavach AI & TripMind
+learning:    🌱 GenAI, Prompt Engineering, ADBMS
+open_to:     🤝 Internships | Freelance | Open-source | Collaboration
+```
+
+> *"First, solve the problem. Then, write the code."*
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,py,flask,cpp,java,mysql,mongodb,git,github,vscode,postman&theme=dark" alt="skills"/>
+
+<br/><br/>
+
+![GenAI](https://img.shields.io/badge/Generative%20AI-6E40C9?style=flat-square&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=flat-square)
+![AI Tools](https://img.shields.io/badge/AI%20Tools-7C3AED?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-0EA5E9?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-1F2A44?style=flat-square)
+![NoSQL](https://img.shields.io/badge/NoSQL-1F2A44?style=flat-square)
+![ADBMS](https://img.shields.io/badge/ADBMS-1F2A44?style=flat-square)
+![OOPS](https://img.shields.io/badge/OOPS-1F2A44?style=flat-square)
+![DSA](https://img.shields.io/badge/DSA-1F2A44?style=flat-square)
+![Web Technology](https://img.shields.io/badge/Web%20Technology-1F2A44?style=flat-square)
+![Software Engineering](https://img.shields.io/badge/Software%20Engineering-1F2A44?style=flat-square)
+![Software Testing](https://img.shields.io/badge/Software%20Testing-1F2A44?style=flat-square)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is |
+|---|---|
+| 🛡️ **Kavach AI** | Women & child safety platform |
+| 📈 **SalesFlow** | Enterprise-grade hybrid CRM with an automated QA diagnostics workspace |
+| 🌾 **GramSwasthya** | Health-focused platform for village communities |
+| 🧳 **TripMind** | The ultimate AI ecosystem for travel, weddings & logistics |
+| 🍳 **ChefAI** | AI cooking companion for recipes and meal ideas |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=mayur09764-sketch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=6e40c9" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayur09764-sketch&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=mayur09764-sketch&theme=tokyonight&hide_border=true&background=0d1117&ring=6e40c9&fire=a78bfa&currStreakLabel=a78bfa" alt="streak"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayur09764-sketch/mayur09764-sketch/output/github-snake-dark.svg"/>
+  <img alt="snake animation" src="https://raw.githubusercontent.com/mayur09764-sketch/mayur09764-sketch/output/github-snake.svg"/>
+</picture>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+Open to interesting projects, ideas, and conversations.
+
+<a href="https://www.linkedin.com/in/mayur-kale-114262295/"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.instagram.com/_mayur11__"><img src="https://img.shields.io/badge/Follow%20on-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,50:1f2a44,100:0d1117&height=140&section=footer" width="100%" alt="footer"/>
+
+</div>
