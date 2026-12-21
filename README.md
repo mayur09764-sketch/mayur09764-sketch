@@ -101,16 +101,6 @@ open_to:     🤝 Internships | Freelance | Open-source | Collaboration
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mayur09764-sketch&bg_color=0d1117&color=F5C542&line=B91C1C&point=ffffff&area=true&area_color=B91C1C&hide_border=true&title_color=F5C542&custom_title=Contribution%20Graph" width="100%" alt="activity graph"/>
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
