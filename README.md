@@ -33,7 +33,7 @@ learning:    🌱 GenAI, Prompt Engineering, ADBMS
 open_to:     🤝 Internships | Freelance | Open-source | Collaboration
 ```
 
-> *"First, solve the problem. Then, write the code."*
+
 
 ---
 
