@@ -93,7 +93,7 @@ open_to:     🤝 Internships | Freelance | Open-source | Collaboration
 
 <img src="https://raw.githubusercontent.com/mayur09764-sketch/mayur09764-sketch/main/hud-core.svg" width="170" alt="HUD core"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3500&pause=1200&color=F5C542&center=true&vCenter=true&width=800&height=60&lines=I+am+Iron+Man.;Sometimes+you+gotta+run+before+you+can+walk.;Genius.+Builder.+Learner.+Future+engineer." alt="Tony Stark tagline"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3500&pause=1200&color=F5C542&center=true&vCenter=true&width=800&height=60&lines=Think+Code+Deploy;Sometimes+you+gotta+run+before+you+can+walk.;Genius.+Builder.+Learner.+Future+engineer." alt="Tony Stark tagline"/>
 
 *— Tony Stark (Robert Downey Jr.)*
 
