@@ -10,7 +10,7 @@
 
 <a href="https://www.linkedin.com/in/mayur-kale-114262295/"><img src="https://img.shields.io/badge/LinkedIn-C8102E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/_mayur11__"><img src="https://img.shields.io/badge/Instagram-D4AF37?style=for-the-badge&logo=instagram&logoColor=0A0A0C" alt="Instagram"/></a>
-<a href="https://mayur09764-sketch.github.io"><img src="https://img.shields.io/badge/Portfolio-2A2A30?style=for-the-badge&logo=googlechrome&logoColor=D4AF37" alt="Portfolio"/></a>
+<a href="https://resume-dun-six-93.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2A2A30?style=for-the-badge&logo=googlechrome&logoColor=D4AF37" alt="Portfolio"/></a>
 
 <br/><br/>
 
