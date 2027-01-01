@@ -67,13 +67,11 @@ open_to:      Internships | Freelance | Open-source | Collaboration
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=0:04100B,50:0F2E21,100:1F5A40&stroke=6B8E6B&strokeWidth=1&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=CREATIONS%20·%20PROJECTS" width="100%" alt="Projects"/></div>
 
-| ⚔️ Project | 📜 What it does | 🧰 Stack |
-|:--|:--|:--|
-| 🛡️ **Kavach AI** | Women & child safety platform with SOS alerts, unsafe-area reporting, safe routes and an AI safety chatbot | Flask · MySQL · Gemini API |
-| 📈 **SalesFlow** | Enterprise-grade hybrid CRM with an automated QA diagnostics workspace | Flask · MySQL · DBMS |
-| 🌾 **GramSwasthya** | Health-tech platform built for village communities | Full-Stack |
-| 🧳 **TripMind** | AI ecosystem for travel, weddings & logistics with day-by-day itineraries and live weather | Flask · Gemini API · OpenWeatherMap |
-| 🍳 **ChefAI** | Turns your ingredients into recipes with nutrition info and a meal planner | Flask · MySQL · Gemini API |
+<div align="center">
+
+<a href="https://resume-dun-six-93.vercel.app"><img src="https://raw.githubusercontent.com/mayur09764-sketch/mayur09764-sketch/main/projects.svg" width="100%" alt="Projects: Kavach AI, SalesFlow, GramSwasthya, TripMind, ChefAI, Aiden, OneDesk"/></a>
+
+</div>
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=0:04100B,50:0F2E21,100:1F5A40&stroke=6B8E6B&strokeWidth=1&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=CAMPAIGNS%20·%20EXPERIENCE" width="100%" alt="Experience"/></div>
 
@@ -125,7 +123,7 @@ Open to ambitious projects, bold ideas, and serious conversations.
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/mayur09764-sketch/mayur09764-sketch/main/doom-throne.svg" width="760" alt="Doom on the throne"/>
+<img src="https://raw.githubusercontent.com/mayur09764-sketch/mayur09764-sketch/main/doom-moving.svg" width="440" alt="Doctor Doom"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:04100B,50:0F2E21,100:1F5A40&height=140&section=footer" width="100%" alt="footer"/>
 
