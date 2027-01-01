@@ -17,11 +17,11 @@
 <img src="https://komarev.com/ghpvc/?username=mayur09764-sketch&label=Subjects%20Visited&color=1F4D3A&labelColor=04100B&style=for-the-badge" alt="views"/>
 <img src="https://img.shields.io/github/followers/mayur09764-sketch?label=Followers&style=for-the-badge&color=C9B26B&labelColor=04100B" alt="followers"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient&customColorList=04100B,C9B26B,04100B" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:04100B,50:C9B26B,100:04100B" width="100%" alt=""/>
 
 </div>
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=gradient&customColorList=04100B,0F2E21,1F5A40&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=ABOUT%20THE%20ARCHITECT" width="100%" alt="About"/></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=0:04100B,50:0F2E21,100:1F5A40&stroke=6B8E6B&strokeWidth=1&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=ABOUT%20THE%20ARCHITECT" width="100%" alt="About"/></div>
 
 ```yaml
 name:         Mayur Kale
@@ -33,7 +33,7 @@ learning:     GenAI · Prompt Engineering · ADBMS
 open_to:      Internships | Freelance | Open-source | Collaboration
 ```
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=gradient&customColorList=04100B,0F2E21,1F5A40&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=ARSENAL%20·%20TECH%20STACK" width="100%" alt="Tech stack"/></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=0:04100B,50:0F2E21,100:1F5A40&stroke=6B8E6B&strokeWidth=1&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=ARSENAL%20·%20TECH%20STACK" width="100%" alt="Tech stack"/></div>
 
 <div align="center">
 
@@ -65,7 +65,7 @@ open_to:      Internships | Freelance | Open-source | Collaboration
 
 </div>
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=gradient&customColorList=04100B,0F2E21,1F5A40&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=CREATIONS%20·%20PROJECTS" width="100%" alt="Projects"/></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=0:04100B,50:0F2E21,100:1F5A40&stroke=6B8E6B&strokeWidth=1&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=CREATIONS%20·%20PROJECTS" width="100%" alt="Projects"/></div>
 
 | ⚔️ Project | 📜 What it does | 🧰 Stack |
 |:--|:--|:--|
@@ -75,7 +75,7 @@ open_to:      Internships | Freelance | Open-source | Collaboration
 | 🧳 **TripMind** | AI ecosystem for travel, weddings & logistics with day-by-day itineraries and live weather | Flask · Gemini API · OpenWeatherMap |
 | 🍳 **ChefAI** | Turns your ingredients into recipes with nutrition info and a meal planner | Flask · MySQL · Gemini API |
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=gradient&customColorList=04100B,0F2E21,1F5A40&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=CAMPAIGNS%20·%20EXPERIENCE" width="100%" alt="Experience"/></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=0:04100B,50:0F2E21,100:1F5A40&stroke=6B8E6B&strokeWidth=1&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=CAMPAIGNS%20·%20EXPERIENCE" width="100%" alt="Experience"/></div>
 
 | 📅 When | 💼 Role | 🏢 Company |
 |:--|:--|:--|
@@ -83,7 +83,7 @@ open_to:      Internships | Freelance | Open-source | Collaboration
 | **Aug 2024** | Java Intern | Technohacks EduTech |
 | **Jul 2024** | C++ Programming Intern | Code Alpha |
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=gradient&customColorList=04100B,0F2E21,1F5A40&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=DECREES%20·%20CERTIFICATIONS" width="100%" alt="Certifications"/></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=0:04100B,50:0F2E21,100:1F5A40&stroke=6B8E6B&strokeWidth=1&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=DECREES%20·%20CERTIFICATIONS" width="100%" alt="Certifications"/></div>
 
 <div align="center">
 
@@ -96,7 +96,7 @@ open_to:      Internships | Freelance | Open-source | Collaboration
 
 </div>
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=gradient&customColorList=04100B,0F2E21,1F5A40&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=EDUCATION" width="100%" alt="Education"/></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=0:04100B,50:0F2E21,100:1F5A40&stroke=6B8E6B&strokeWidth=1&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=EDUCATION" width="100%" alt="Education"/></div>
 
 | 🎓 Program | 📖 Full name | ⏳ Status |
 |:--|:--|:--|
@@ -104,7 +104,7 @@ open_to:      Internships | Freelance | Open-source | Collaboration
 | **BCA** | Bachelor of Computer Applications | Since 2024 |
 | **MCA** | Master of Computer Applications | Pursuing |
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=gradient&customColorList=04100B,0F2E21,1F5A40&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=THE%20INCURSION" width="100%" alt="Incursion"/></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=0:04100B,50:0F2E21,100:1F5A40&stroke=6B8E6B&strokeWidth=1&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=THE%20INCURSION" width="100%" alt="Incursion"/></div>
 
 <div align="center">
 
@@ -113,7 +113,7 @@ open_to:      Internships | Freelance | Open-source | Collaboration
 
 </div>
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=gradient&customColorList=04100B,0F2E21,1F5A40&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=SUMMON%20ME" width="100%" alt="Connect"/></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=62&color=0:04100B,50:0F2E21,100:1F5A40&stroke=6B8E6B&strokeWidth=1&section=header&fontSize=24&fontColor=D6C27A&animation=fadeIn&text=SUMMON%20ME" width="100%" alt="Connect"/></div>
 
 <div align="center">
 
